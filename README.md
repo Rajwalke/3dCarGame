@@ -1,7 +1,7 @@
 # CarGameWebGL
 
-### 3D Car Game with WebGL
+### 3D Car Game with gesture
 
-## [Demo](https://www.web-man.ch/cargame/)
+<!-- ## [Demo](https://www.web-man.ch/cargame/) -->
 
-## Note: unfortunately works only on the desktop computer, it requires a keyboard.
+<!-- ## Note: unfortunately works only on the desktop computer, it requires a keyboard. -->
